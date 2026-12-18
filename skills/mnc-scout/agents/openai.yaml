@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: scout"
+  short_description: "Search for the best existing skill, MCP server, extension or CLI tool for a job, and propose one with the..."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: overnight"
+  short_description: "Prepare a long unattended run: a tight brief, safe limits (no deploys, no installs, no pushes to main), a..."

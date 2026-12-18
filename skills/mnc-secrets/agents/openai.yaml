@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: secrets"
+  short_description: "Keep secrets out of code and history: scan with gitleaks, add a pre-commit hook, move secrets to the..."

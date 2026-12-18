@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: learn"
+  short_description: "Run a time-boxed spike to learn an unfamiliar tool or library on a scratch branch, and explain what was..."

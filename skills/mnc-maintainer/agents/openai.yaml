@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: maintainer"
+  short_description: "Before any code is written, find the latest version of every direct dependency and check that the set fits..."

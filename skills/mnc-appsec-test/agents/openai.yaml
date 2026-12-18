@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: appsec test"
+  short_description: "Test a running app for vulnerabilities: OWASP ZAP baseline scan, auth and access-control tests, injection..."

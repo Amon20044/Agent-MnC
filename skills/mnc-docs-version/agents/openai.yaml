@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: docs version"
+  short_description: "Find the documentation for the exact version of a library or tool the repo uses, before writing code..."

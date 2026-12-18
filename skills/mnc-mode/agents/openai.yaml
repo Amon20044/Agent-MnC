@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: mode"
+  short_description: "Pick the working mode for a task: startup (ship as soon as possible), fast, medium or hardcore."

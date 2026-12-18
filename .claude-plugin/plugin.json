@@ -1,0 +1,23 @@
+{
+  "name": "agent-mnc",
+  "version": "0.1.0",
+  "description": "A company of agent departments: 54 skills that plan, research, design, build, test, simulate, secure, review and ship, and that find, vet, install and log the tools each department needs.",
+  "author": {
+    "name": "Amon20044",
+    "url": "https://github.com/Amon20044"
+  },
+  "homepage": "https://github.com/Amon20044/agent-MnC",
+  "repository": "https://github.com/Amon20044/agent-MnC",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "gemini-cli",
+    "opencode",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "mcp",
+    "devops",
+    "testing"
+  ]
+}

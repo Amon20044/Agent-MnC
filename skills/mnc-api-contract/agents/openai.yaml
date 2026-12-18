@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: API contract"
+  short_description: "Write or update the API contract first (OpenAPI, JSON Schema, GraphQL or protobuf), lint it, and version..."

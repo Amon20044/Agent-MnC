@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: brief"
+  short_description: "Turn a rough request into a brief with Goal, Context, Non-goals, Constraints, Done when and a proof..."

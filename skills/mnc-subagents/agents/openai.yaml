@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: subagents"
+  short_description: "Split work across subagents when the agent supports them: independent research, parallel reviews or..."

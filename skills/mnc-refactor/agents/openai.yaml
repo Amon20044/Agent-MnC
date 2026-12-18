@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: refactor"
+  short_description: "Refactor safely in small steps with tests green after each one, one theme per pass, guided by the code graph."

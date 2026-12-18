@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: CI"
+  short_description: "Build or fix the CI pipeline: stages in order (lint, types, unit, build, integration, security, e2e),..."

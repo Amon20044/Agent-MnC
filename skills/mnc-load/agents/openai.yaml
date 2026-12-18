@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: load"
+  short_description: "Write and run k6 load tests with thresholds taken from the SLOs (latency percentiles, error rate), against..."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: regression"
+  short_description: "Keep a backend and API regression suite: golden-file response tests, a test for every fixed bug, real..."

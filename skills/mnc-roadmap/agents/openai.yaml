@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: roadmap"
+  short_description: "Split a large goal into phases, each with a gate that a test or a recorded run proves, and keep..."

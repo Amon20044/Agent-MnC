@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: infra"
+  short_description: "Write infrastructure as code (Terraform or OpenTofu, Kubernetes manifests, Dockerfiles) with a reviewed..."

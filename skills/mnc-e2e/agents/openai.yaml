@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: e2e"
+  short_description: "Write end-to-end checks for the main user journeys as saved ego lite scripts that read back the result and..."

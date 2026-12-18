@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: backend data"
+  short_description: "Write data access code that is correct and fast: transactions, no N+1 queries, indexes that match queries,..."

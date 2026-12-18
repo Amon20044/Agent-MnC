@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: security"
+  short_description: "Run the security phase: threat model for new surfaces, OWASP ASVS checks, and the scans (Semgrep,..."

@@ -1,0 +1,304 @@
+{
+  "version": "0.1.0",
+  "modes": {
+    "startup": "Ship as soon as possible: one-paragraph brief, build, smoke test, ship.",
+    "fast": "Default. Research the docs, LLD, contract first, code-graph check, unit and regression tests.",
+    "medium": "Fast plus e2e, accessibility, security scans, green CI and a review.",
+    "hardcore": "Every phase and gate: load and chaos runs, mutation tests, threat model, tested rollback."
+  },
+  "phases": {
+    "plan": {
+      "evidence": [
+        "brief.md"
+      ],
+      "modes": [
+        "startup",
+        "fast",
+        "medium",
+        "hardcore"
+      ]
+    },
+    "research": {
+      "evidence": [
+        "references.md"
+      ],
+      "modes": [
+        "fast",
+        "medium",
+        "hardcore"
+      ]
+    },
+    "design": {
+      "evidence": [
+        "lld.md",
+        "dependencies.md"
+      ],
+      "modes": [
+        "fast",
+        "medium",
+        "hardcore"
+      ]
+    },
+    "build": {
+      "evidence": [],
+      "modes": [
+        "startup",
+        "fast",
+        "medium",
+        "hardcore"
+      ]
+    },
+    "test": {
+      "evidence": [
+        "tests.md"
+      ],
+      "modes": [
+        "startup",
+        "fast",
+        "medium",
+        "hardcore"
+      ]
+    },
+    "simulate": {
+      "evidence": [
+        "simulation.md"
+      ],
+      "modes": [
+        "hardcore"
+      ]
+    },
+    "secure": {
+      "evidence": [
+        "security.md"
+      ],
+      "modes": [
+        "medium",
+        "hardcore"
+      ]
+    },
+    "review": {
+      "evidence": [
+        "review.md"
+      ],
+      "modes": [
+        "medium",
+        "hardcore"
+      ]
+    },
+    "ship": {
+      "evidence": [
+        "pipeline.md"
+      ],
+      "modes": [
+        "medium",
+        "hardcore"
+      ]
+    },
+    "learn": {
+      "evidence": [],
+      "modes": [
+        "medium",
+        "hardcore"
+      ]
+    }
+  },
+  "departments": [
+    {
+      "id": "front-office",
+      "name": "Front office",
+      "colors": [
+        "#6366F1",
+        "#4338CA"
+      ],
+      "summary": "Intake, mode, routing and phase gates",
+      "skills": [
+        "mnc-ceo",
+        "mnc-brief",
+        "mnc-mode",
+        "mnc-pick-model"
+      ]
+    },
+    {
+      "id": "procurement",
+      "name": "Procurement",
+      "colors": [
+        "#F59E0B",
+        "#D97706"
+      ],
+      "summary": "Find, vet, install and write skills and tools",
+      "skills": [
+        "mnc-scout",
+        "mnc-vet",
+        "mnc-install",
+        "mnc-skill-smith"
+      ]
+    },
+    {
+      "id": "strategy",
+      "name": "Strategy and product",
+      "colors": [
+        "#A855F7",
+        "#7E22CE"
+      ],
+      "summary": "What gets built and why",
+      "skills": [
+        "mnc-spec",
+        "mnc-roadmap",
+        "mnc-decision-record"
+      ]
+    },
+    {
+      "id": "research",
+      "name": "Research and learning",
+      "colors": [
+        "#14B8A6",
+        "#0F766E"
+      ],
+      "summary": "Facts from outside the repo",
+      "skills": [
+        "mnc-research",
+        "mnc-docs-version",
+        "mnc-learn"
+      ]
+    },
+    {
+      "id": "architecture",
+      "name": "Architecture",
+      "colors": [
+        "#3B82F6",
+        "#1D4ED8"
+      ],
+      "summary": "Structure, contracts and the code graph",
+      "skills": [
+        "mnc-architect",
+        "mnc-lld",
+        "mnc-api-contract",
+        "mnc-data-model",
+        "mnc-code-graph"
+      ]
+    },
+    {
+      "id": "frontend",
+      "name": "Frontend",
+      "colors": [
+        "#EC4899",
+        "#BE185D"
+      ],
+      "summary": "UI code, UX quality, accessibility, motion",
+      "skills": [
+        "mnc-frontend-ui",
+        "mnc-ux-review",
+        "mnc-frontend-a11y",
+        "mnc-motion"
+      ]
+    },
+    {
+      "id": "backend",
+      "name": "Backend",
+      "colors": [
+        "#22C55E",
+        "#15803D"
+      ],
+      "summary": "APIs, data and integrations",
+      "skills": [
+        "mnc-backend-api",
+        "mnc-backend-data",
+        "mnc-integrations"
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "QA and test factory",
+      "colors": [
+        "#F97316",
+        "#C2410C"
+      ],
+      "summary": "Every kind of test and the regression suite",
+      "skills": [
+        "mnc-test-suite",
+        "mnc-tdd",
+        "mnc-e2e",
+        "mnc-regression"
+      ]
+    },
+    {
+      "id": "evals",
+      "name": "Evals lab",
+      "colors": [
+        "#EAB308",
+        "#A16207"
+      ],
+      "summary": "Proof that skills, rules and tools help",
+      "skills": [
+        "mnc-evals",
+        "mnc-app-evals"
+      ]
+    },
+    {
+      "id": "simulation",
+      "name": "Simulation lab",
+      "colors": [
+        "#06B6D4",
+        "#0E7490"
+      ],
+      "summary": "Local production-like runs, load and chaos",
+      "skills": [
+        "mnc-local-sim",
+        "mnc-load",
+        "mnc-chaos"
+      ]
+    },
+    {
+      "id": "devops",
+      "name": "DevOps and platform",
+      "colors": [
+        "#64748B",
+        "#334155"
+      ],
+      "summary": "CI, CD, infrastructure and observability",
+      "skills": [
+        "mnc-ci",
+        "mnc-deploy",
+        "mnc-infra",
+        "mnc-observability"
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "colors": [
+        "#EF4444",
+        "#B91C1C"
+      ],
+      "summary": "Threats, vulnerabilities, secrets, supply chain",
+      "skills": [
+        "mnc-security",
+        "mnc-secrets",
+        "mnc-appsec-test",
+        "mnc-supply-chain",
+        "mnc-maintainer"
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Review, release and memory",
+      "colors": [
+        "#8B5CF6",
+        "#6D28D9"
+      ],
+      "summary": "Quality of the whole change, shipping, learning",
+      "skills": [
+        "mnc-review",
+        "mnc-refactor",
+        "mnc-verify-done",
+        "mnc-release",
+        "mnc-memory",
+        "mnc-retro",
+        "mnc-coach",
+        "mnc-subagents",
+        "mnc-persistent",
+        "mnc-overnight"
+      ]
+    }
+  ]
+}

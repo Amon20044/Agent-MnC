@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: spec"
+  short_description: "Write a product spec before building: problem, users, user stories with acceptance criteria, non-goals and..."

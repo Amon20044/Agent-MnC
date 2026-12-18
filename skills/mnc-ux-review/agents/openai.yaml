@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: UX review"
+  short_description: "Check a UI against standard UX principles: Nielsen's 10 heuristics, WCAG 2.2 AA, Core Web Vitals and state..."

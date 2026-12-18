@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: local sim"
+  short_description: "Run a production-like stack locally with one command: services, database, queues, fake third parties,..."

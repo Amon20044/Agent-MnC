@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: code graph"
+  short_description: "Build a dependency graph of the repo and compute fan-in, fan-out, import cycles and the blast radius of a..."

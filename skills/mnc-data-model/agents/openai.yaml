@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: data model"
+  short_description: "Design tables, indexes and migrations with a rollback path, using expand-then-contract for live systems."

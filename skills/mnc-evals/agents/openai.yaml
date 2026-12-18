@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: evals"
+  short_description: "Prove a skill, rule or installed tool helps: test that skills open when they should and stay closed..."

@@ -1,0 +1,14 @@
+{
+  "_note": "Versions this guide was written against. mnc-docs-version reads the docs for the version the repo actually uses; these are fallbacks for new setups. Update in a pull request.",
+  "checked": "2026-12-18",
+  "tools": {
+    "ego-lite": "app from lite.ego.app; check `ego-browser skill` for its helpers",
+    "axe-core": "4.x",
+    "k6": "1.x",
+    "semgrep": "1.x",
+    "osv-scanner": "2.x",
+    "gitleaks": "8.x",
+    "trivy": "0.x",
+    "toxiproxy": "2.x"
+  }
+}

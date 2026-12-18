@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: persistent"
+  short_description: "Work through a long task without stopping early: keep a progress file, re-check the brief each step, and..."

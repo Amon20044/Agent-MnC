@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: LLD"
+  short_description: "Write and verify the low-level design: modules, interfaces with types, error cases, sequence of calls and..."

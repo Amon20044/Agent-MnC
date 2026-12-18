@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: app evals"
+  short_description: "Build evals for an LLM feature in the user's app: a fixed dataset, graders (exact, rubric, model-graded),..."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: architect"
+  short_description: "Write the high-level design: components, boundaries, data flow, the main risks and how the change fits the..."

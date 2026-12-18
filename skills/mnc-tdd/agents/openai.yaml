@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: TDD"
+  short_description: "Work test-first: write a failing test for the next behaviour, make it pass with the smallest change, then..."

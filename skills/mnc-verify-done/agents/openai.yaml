@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: verify done"
+  short_description: "Check the work is really done: every Done-when item in the brief proven by its command, gates passed for..."

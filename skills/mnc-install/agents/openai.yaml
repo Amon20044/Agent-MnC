@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: install"
+  short_description: "Install a vetted skill, MCP server or extension into the right MNC department, pinned and recorded in the..."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: supply chain"
+  short_description: "Secure dependencies and builds: lockfiles, vulnerability audit, SBOM with Syft, scanning with Grype,..."

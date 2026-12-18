@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: motion"
+  short_description: "Add purposeful UI motion: short, interruptible transitions that explain change, with reduced-motion..."

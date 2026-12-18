@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: vet"
+  short_description: "Check a candidate skill, MCP server or extension before anything is installed: license, maintenance,..."

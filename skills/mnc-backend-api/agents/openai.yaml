@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: backend API"
+  short_description: "Build or change API endpoints from the contract: validation at the edge, idempotent writes, timeouts,..."

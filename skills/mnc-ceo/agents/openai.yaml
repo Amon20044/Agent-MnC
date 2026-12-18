@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: CEO"
+  short_description: "Run a task through the MNC company: write the brief, pick the mode, route each phase to its department and..."

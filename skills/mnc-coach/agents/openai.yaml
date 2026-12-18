@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: coach"
+  short_description: "Explain what is happening and why at each gate, show the trade-offs of the chosen approach against the..."

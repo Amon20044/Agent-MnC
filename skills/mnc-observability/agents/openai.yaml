@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: observability"
+  short_description: "Add traces, metrics and logs with OpenTelemetry, dashboards in Grafana, alerts on user-facing symptoms and..."

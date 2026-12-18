@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: pick model"
+  short_description: "Choose which model and thinking level to use for each phase of a task, by cost, context size and difficulty."

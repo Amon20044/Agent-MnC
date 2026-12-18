@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: decision record"
+  short_description: "Write a short architecture decision record (ADR) for any choice that is hard to undo: the context, the..."

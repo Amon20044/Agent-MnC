@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: integrations"
+  short_description: "Integrate third-party APIs and webhooks safely: wrapped in an adapter, faked in tests, verified..."
