@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="Agent MNC. An AI-run company of agent skills: 13 departments and 61 skills that find, vet, install, use and learn." src="assets/banner.png" width="100%">
+<img alt="Agent MNC. 61 agent skills in 13 departments that find, vet, install and learn the best tools for every job." src="assets/banner.png" width="100%">
 
 <br/>
 
@@ -163,185 +163,185 @@ security            1   1       0   2      0      0  -
 
 ## 🧰 The 61 skills
 
-### <img src="assets/departments/front-office.svg" width="28" align="center" alt=""> Front office
+### <img src="assets/departments/front-office.png" width="28" align="center" alt=""> Front office
 
 <sub>Intake, mode, routing and phase gates.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-ceo/SKILL.md"><img src="assets/skills/mnc-ceo.svg" width="88" alt="mnc-ceo"><br><sub><b>ceo</b></sub></a><br><sub>Run the company</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-brief/SKILL.md"><img src="assets/skills/mnc-brief.svg" width="88" alt="mnc-brief"><br><sub><b>brief</b></sub></a><br><sub>Task brief</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-mode/SKILL.md"><img src="assets/skills/mnc-mode.svg" width="88" alt="mnc-mode"><br><sub><b>mode</b></sub></a><br><sub>Pick a mode</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-pick-model/SKILL.md"><img src="assets/skills/mnc-pick-model.svg" width="88" alt="mnc-pick-model"><br><sub><b>pick-model</b></sub></a><br><sub>Pick a model</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-human-os/SKILL.md"><img src="assets/skills/mnc-human-os.svg" width="88" alt="mnc-human-os"><br><sub><b>human-os</b></sub></a><br><sub>Talk to the person</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-ceo/SKILL.md"><img src="assets/skills/mnc-ceo.png" width="96" alt="mnc-ceo"><br><sub><b>ceo</b></sub></a><br><sub>Run the company</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-brief/SKILL.md"><img src="assets/skills/mnc-brief.png" width="96" alt="mnc-brief"><br><sub><b>brief</b></sub></a><br><sub>Task brief</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-mode/SKILL.md"><img src="assets/skills/mnc-mode.png" width="96" alt="mnc-mode"><br><sub><b>mode</b></sub></a><br><sub>Pick a mode</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-pick-model/SKILL.md"><img src="assets/skills/mnc-pick-model.png" width="96" alt="mnc-pick-model"><br><sub><b>pick-model</b></sub></a><br><sub>Pick a model</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-human-os/SKILL.md"><img src="assets/skills/mnc-human-os.png" width="96" alt="mnc-human-os"><br><sub><b>human-os</b></sub></a><br><sub>Talk to the person</sub></td>
 </tr>
 </table>
 
-### <img src="assets/departments/procurement.svg" width="28" align="center" alt=""> Procurement
+### <img src="assets/departments/procurement.png" width="28" align="center" alt=""> Procurement
 
 <sub>Find, vet, install and write skills and tools.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-scout/SKILL.md"><img src="assets/skills/mnc-scout.svg" width="88" alt="mnc-scout"><br><sub><b>scout</b></sub></a><br><sub>Find tools</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-vet/SKILL.md"><img src="assets/skills/mnc-vet.svg" width="88" alt="mnc-vet"><br><sub><b>vet</b></sub></a><br><sub>Vet a tool</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-install/SKILL.md"><img src="assets/skills/mnc-install.svg" width="88" alt="mnc-install"><br><sub><b>install</b></sub></a><br><sub>Install a tool</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-skill-smith/SKILL.md"><img src="assets/skills/mnc-skill-smith.svg" width="88" alt="mnc-skill-smith"><br><sub><b>skill-smith</b></sub></a><br><sub>Write a skill</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-library-first/SKILL.md"><img src="assets/skills/mnc-library-first.svg" width="88" alt="mnc-library-first"><br><sub><b>library-first</b></sub></a><br><sub>Library before scratch</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-scout/SKILL.md"><img src="assets/skills/mnc-scout.png" width="96" alt="mnc-scout"><br><sub><b>scout</b></sub></a><br><sub>Find tools</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-vet/SKILL.md"><img src="assets/skills/mnc-vet.png" width="96" alt="mnc-vet"><br><sub><b>vet</b></sub></a><br><sub>Vet a tool</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-install/SKILL.md"><img src="assets/skills/mnc-install.png" width="96" alt="mnc-install"><br><sub><b>install</b></sub></a><br><sub>Install a tool</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-skill-smith/SKILL.md"><img src="assets/skills/mnc-skill-smith.png" width="96" alt="mnc-skill-smith"><br><sub><b>skill-smith</b></sub></a><br><sub>Write a skill</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-library-first/SKILL.md"><img src="assets/skills/mnc-library-first.png" width="96" alt="mnc-library-first"><br><sub><b>library-first</b></sub></a><br><sub>Library before scratch</sub></td>
 </tr>
 </table>
 
-### <img src="assets/departments/strategy.svg" width="28" align="center" alt=""> Strategy and product
+### <img src="assets/departments/strategy.png" width="28" align="center" alt=""> Strategy and product
 
 <sub>What gets built and why.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-spec/SKILL.md"><img src="assets/skills/mnc-spec.svg" width="88" alt="mnc-spec"><br><sub><b>spec</b></sub></a><br><sub>Write the spec</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-roadmap/SKILL.md"><img src="assets/skills/mnc-roadmap.svg" width="88" alt="mnc-roadmap"><br><sub><b>roadmap</b></sub></a><br><sub>Plan the roadmap</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-decision-record/SKILL.md"><img src="assets/skills/mnc-decision-record.svg" width="88" alt="mnc-decision-record"><br><sub><b>decision-record</b></sub></a><br><sub>Record a decision</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-spec/SKILL.md"><img src="assets/skills/mnc-spec.png" width="96" alt="mnc-spec"><br><sub><b>spec</b></sub></a><br><sub>Write the spec</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-roadmap/SKILL.md"><img src="assets/skills/mnc-roadmap.png" width="96" alt="mnc-roadmap"><br><sub><b>roadmap</b></sub></a><br><sub>Plan the roadmap</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-decision-record/SKILL.md"><img src="assets/skills/mnc-decision-record.png" width="96" alt="mnc-decision-record"><br><sub><b>decision-record</b></sub></a><br><sub>Record a decision</sub></td>
 </tr>
 </table>
 
-### <img src="assets/departments/research.svg" width="28" align="center" alt=""> Research and learning
+### <img src="assets/departments/research.png" width="28" align="center" alt=""> Research and learning
 
 <sub>Facts from outside the repo.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-research/SKILL.md"><img src="assets/skills/mnc-research.svg" width="88" alt="mnc-research"><br><sub><b>research</b></sub></a><br><sub>Web research</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-docs-version/SKILL.md"><img src="assets/skills/mnc-docs-version.svg" width="88" alt="mnc-docs-version"><br><sub><b>docs-version</b></sub></a><br><sub>Docs for this version</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-learn/SKILL.md"><img src="assets/skills/mnc-learn.svg" width="88" alt="mnc-learn"><br><sub><b>learn</b></sub></a><br><sub>Learn and teach</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-llms-txt/SKILL.md"><img src="assets/skills/mnc-llms-txt.svg" width="88" alt="mnc-llms-txt"><br><sub><b>llms-txt</b></sub></a><br><sub>Live llms.txt</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-languages/SKILL.md"><img src="assets/skills/mnc-languages.svg" width="88" alt="mnc-languages"><br><sub><b>languages</b></sub></a><br><sub>Per-language playbooks</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-research/SKILL.md"><img src="assets/skills/mnc-research.png" width="96" alt="mnc-research"><br><sub><b>research</b></sub></a><br><sub>Web research</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-docs-version/SKILL.md"><img src="assets/skills/mnc-docs-version.png" width="96" alt="mnc-docs-version"><br><sub><b>docs-version</b></sub></a><br><sub>Docs for this version</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-learn/SKILL.md"><img src="assets/skills/mnc-learn.png" width="96" alt="mnc-learn"><br><sub><b>learn</b></sub></a><br><sub>Learn and teach</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-llms-txt/SKILL.md"><img src="assets/skills/mnc-llms-txt.png" width="96" alt="mnc-llms-txt"><br><sub><b>llms-txt</b></sub></a><br><sub>Live llms.txt</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-languages/SKILL.md"><img src="assets/skills/mnc-languages.png" width="96" alt="mnc-languages"><br><sub><b>languages</b></sub></a><br><sub>Per-language playbooks</sub></td>
 </tr>
 </table>
 
-### <img src="assets/departments/architecture.svg" width="28" align="center" alt=""> Architecture
+### <img src="assets/departments/architecture.png" width="28" align="center" alt=""> Architecture
 
 <sub>Structure, contracts and the code graph.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-architect/SKILL.md"><img src="assets/skills/mnc-architect.svg" width="88" alt="mnc-architect"><br><sub><b>architect</b></sub></a><br><sub>High-level design</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-lld/SKILL.md"><img src="assets/skills/mnc-lld.svg" width="88" alt="mnc-lld"><br><sub><b>lld</b></sub></a><br><sub>Low-level design</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-api-contract/SKILL.md"><img src="assets/skills/mnc-api-contract.svg" width="88" alt="mnc-api-contract"><br><sub><b>api-contract</b></sub></a><br><sub>Contract first</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-data-model/SKILL.md"><img src="assets/skills/mnc-data-model.svg" width="88" alt="mnc-data-model"><br><sub><b>data-model</b></sub></a><br><sub>Data model</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-code-graph/SKILL.md"><img src="assets/skills/mnc-code-graph.svg" width="88" alt="mnc-code-graph"><br><sub><b>code-graph</b></sub></a><br><sub>Code graph</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-ddd/SKILL.md"><img src="assets/skills/mnc-ddd.svg" width="88" alt="mnc-ddd"><br><sub><b>ddd</b></sub></a><br><sub>Domain model</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-architect/SKILL.md"><img src="assets/skills/mnc-architect.png" width="96" alt="mnc-architect"><br><sub><b>architect</b></sub></a><br><sub>High-level design</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-lld/SKILL.md"><img src="assets/skills/mnc-lld.png" width="96" alt="mnc-lld"><br><sub><b>lld</b></sub></a><br><sub>Low-level design</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-api-contract/SKILL.md"><img src="assets/skills/mnc-api-contract.png" width="96" alt="mnc-api-contract"><br><sub><b>api-contract</b></sub></a><br><sub>Contract first</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-data-model/SKILL.md"><img src="assets/skills/mnc-data-model.png" width="96" alt="mnc-data-model"><br><sub><b>data-model</b></sub></a><br><sub>Data model</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-code-graph/SKILL.md"><img src="assets/skills/mnc-code-graph.png" width="96" alt="mnc-code-graph"><br><sub><b>code-graph</b></sub></a><br><sub>Code graph</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-ddd/SKILL.md"><img src="assets/skills/mnc-ddd.png" width="96" alt="mnc-ddd"><br><sub><b>ddd</b></sub></a><br><sub>Domain model</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-principles/SKILL.md"><img src="assets/skills/mnc-principles.svg" width="88" alt="mnc-principles"><br><sub><b>principles</b></sub></a><br><sub>Design principles</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-principles/SKILL.md"><img src="assets/skills/mnc-principles.png" width="96" alt="mnc-principles"><br><sub><b>principles</b></sub></a><br><sub>Design principles</sub></td>
 </tr>
 </table>
 
-### <img src="assets/departments/frontend.svg" width="28" align="center" alt=""> Frontend
+### <img src="assets/departments/frontend.png" width="28" align="center" alt=""> Frontend
 
 <sub>UI code, UX quality, accessibility, motion.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-frontend-ui/SKILL.md"><img src="assets/skills/mnc-frontend-ui.svg" width="88" alt="mnc-frontend-ui"><br><sub><b>frontend-ui</b></sub></a><br><sub>Build the UI</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-ux-review/SKILL.md"><img src="assets/skills/mnc-ux-review.svg" width="88" alt="mnc-ux-review"><br><sub><b>ux-review</b></sub></a><br><sub>Review the UX</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-frontend-a11y/SKILL.md"><img src="assets/skills/mnc-frontend-a11y.svg" width="88" alt="mnc-frontend-a11y"><br><sub><b>frontend-a11y</b></sub></a><br><sub>Accessibility</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-motion/SKILL.md"><img src="assets/skills/mnc-motion.svg" width="88" alt="mnc-motion"><br><sub><b>motion</b></sub></a><br><sub>Motion</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-frontend-ui/SKILL.md"><img src="assets/skills/mnc-frontend-ui.png" width="96" alt="mnc-frontend-ui"><br><sub><b>frontend-ui</b></sub></a><br><sub>Build the UI</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-ux-review/SKILL.md"><img src="assets/skills/mnc-ux-review.png" width="96" alt="mnc-ux-review"><br><sub><b>ux-review</b></sub></a><br><sub>Review the UX</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-frontend-a11y/SKILL.md"><img src="assets/skills/mnc-frontend-a11y.png" width="96" alt="mnc-frontend-a11y"><br><sub><b>frontend-a11y</b></sub></a><br><sub>Accessibility</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-motion/SKILL.md"><img src="assets/skills/mnc-motion.png" width="96" alt="mnc-motion"><br><sub><b>motion</b></sub></a><br><sub>Motion</sub></td>
 </tr>
 </table>
 
-### <img src="assets/departments/backend.svg" width="28" align="center" alt=""> Backend
+### <img src="assets/departments/backend.png" width="28" align="center" alt=""> Backend
 
 <sub>APIs, data and integrations.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-backend-api/SKILL.md"><img src="assets/skills/mnc-backend-api.svg" width="88" alt="mnc-backend-api"><br><sub><b>backend-api</b></sub></a><br><sub>Build the API</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-backend-data/SKILL.md"><img src="assets/skills/mnc-backend-data.svg" width="88" alt="mnc-backend-data"><br><sub><b>backend-data</b></sub></a><br><sub>Data access</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-integrations/SKILL.md"><img src="assets/skills/mnc-integrations.svg" width="88" alt="mnc-integrations"><br><sub><b>integrations</b></sub></a><br><sub>Integrations</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-backend-api/SKILL.md"><img src="assets/skills/mnc-backend-api.png" width="96" alt="mnc-backend-api"><br><sub><b>backend-api</b></sub></a><br><sub>Build the API</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-backend-data/SKILL.md"><img src="assets/skills/mnc-backend-data.png" width="96" alt="mnc-backend-data"><br><sub><b>backend-data</b></sub></a><br><sub>Data access</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-integrations/SKILL.md"><img src="assets/skills/mnc-integrations.png" width="96" alt="mnc-integrations"><br><sub><b>integrations</b></sub></a><br><sub>Integrations</sub></td>
 </tr>
 </table>
 
-### <img src="assets/departments/qa.svg" width="28" align="center" alt=""> QA and test factory
+### <img src="assets/departments/qa.png" width="28" align="center" alt=""> QA and test factory
 
 <sub>Every kind of test and the regression suite.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-test-suite/SKILL.md"><img src="assets/skills/mnc-test-suite.svg" width="88" alt="mnc-test-suite"><br><sub><b>test-suite</b></sub></a><br><sub>Build test suites</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-tdd/SKILL.md"><img src="assets/skills/mnc-tdd.svg" width="88" alt="mnc-tdd"><br><sub><b>tdd</b></sub></a><br><sub>Test first</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-e2e/SKILL.md"><img src="assets/skills/mnc-e2e.svg" width="88" alt="mnc-e2e"><br><sub><b>e2e</b></sub></a><br><sub>End-to-end tests</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-regression/SKILL.md"><img src="assets/skills/mnc-regression.svg" width="88" alt="mnc-regression"><br><sub><b>regression</b></sub></a><br><sub>Regression suite</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-test-suite/SKILL.md"><img src="assets/skills/mnc-test-suite.png" width="96" alt="mnc-test-suite"><br><sub><b>test-suite</b></sub></a><br><sub>Build test suites</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-tdd/SKILL.md"><img src="assets/skills/mnc-tdd.png" width="96" alt="mnc-tdd"><br><sub><b>tdd</b></sub></a><br><sub>Test first</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-e2e/SKILL.md"><img src="assets/skills/mnc-e2e.png" width="96" alt="mnc-e2e"><br><sub><b>e2e</b></sub></a><br><sub>End-to-end tests</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-regression/SKILL.md"><img src="assets/skills/mnc-regression.png" width="96" alt="mnc-regression"><br><sub><b>regression</b></sub></a><br><sub>Regression suite</sub></td>
 </tr>
 </table>
 
-### <img src="assets/departments/evals.svg" width="28" align="center" alt=""> Evals lab
+### <img src="assets/departments/evals.png" width="28" align="center" alt=""> Evals lab
 
 <sub>Proof that skills, rules and tools help.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-evals/SKILL.md"><img src="assets/skills/mnc-evals.svg" width="88" alt="mnc-evals"><br><sub><b>evals</b></sub></a><br><sub>Skill evals</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-app-evals/SKILL.md"><img src="assets/skills/mnc-app-evals.svg" width="88" alt="mnc-app-evals"><br><sub><b>app-evals</b></sub></a><br><sub>App evals</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-evals/SKILL.md"><img src="assets/skills/mnc-evals.png" width="96" alt="mnc-evals"><br><sub><b>evals</b></sub></a><br><sub>Skill evals</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-app-evals/SKILL.md"><img src="assets/skills/mnc-app-evals.png" width="96" alt="mnc-app-evals"><br><sub><b>app-evals</b></sub></a><br><sub>App evals</sub></td>
 </tr>
 </table>
 
-### <img src="assets/departments/simulation.svg" width="28" align="center" alt=""> Simulation lab
+### <img src="assets/departments/simulation.png" width="28" align="center" alt=""> Simulation lab
 
 <sub>Local production-like runs, load and chaos.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-local-sim/SKILL.md"><img src="assets/skills/mnc-local-sim.svg" width="88" alt="mnc-local-sim"><br><sub><b>local-sim</b></sub></a><br><sub>Local production</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-load/SKILL.md"><img src="assets/skills/mnc-load.svg" width="88" alt="mnc-load"><br><sub><b>load</b></sub></a><br><sub>Load tests</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-chaos/SKILL.md"><img src="assets/skills/mnc-chaos.svg" width="88" alt="mnc-chaos"><br><sub><b>chaos</b></sub></a><br><sub>Chaos tests</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-local-sim/SKILL.md"><img src="assets/skills/mnc-local-sim.png" width="96" alt="mnc-local-sim"><br><sub><b>local-sim</b></sub></a><br><sub>Local production</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-load/SKILL.md"><img src="assets/skills/mnc-load.png" width="96" alt="mnc-load"><br><sub><b>load</b></sub></a><br><sub>Load tests</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-chaos/SKILL.md"><img src="assets/skills/mnc-chaos.png" width="96" alt="mnc-chaos"><br><sub><b>chaos</b></sub></a><br><sub>Chaos tests</sub></td>
 </tr>
 </table>
 
-### <img src="assets/departments/devops.svg" width="28" align="center" alt=""> DevOps and platform
+### <img src="assets/departments/devops.png" width="28" align="center" alt=""> DevOps and platform
 
 <sub>CI, CD, infrastructure and observability.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-ci/SKILL.md"><img src="assets/skills/mnc-ci.svg" width="88" alt="mnc-ci"><br><sub><b>ci</b></sub></a><br><sub>CI pipeline</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-deploy/SKILL.md"><img src="assets/skills/mnc-deploy.svg" width="88" alt="mnc-deploy"><br><sub><b>deploy</b></sub></a><br><sub>Deploy safely</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-infra/SKILL.md"><img src="assets/skills/mnc-infra.svg" width="88" alt="mnc-infra"><br><sub><b>infra</b></sub></a><br><sub>Infrastructure</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-observability/SKILL.md"><img src="assets/skills/mnc-observability.svg" width="88" alt="mnc-observability"><br><sub><b>observability</b></sub></a><br><sub>Observability</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-ci/SKILL.md"><img src="assets/skills/mnc-ci.png" width="96" alt="mnc-ci"><br><sub><b>ci</b></sub></a><br><sub>CI pipeline</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-deploy/SKILL.md"><img src="assets/skills/mnc-deploy.png" width="96" alt="mnc-deploy"><br><sub><b>deploy</b></sub></a><br><sub>Deploy safely</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-infra/SKILL.md"><img src="assets/skills/mnc-infra.png" width="96" alt="mnc-infra"><br><sub><b>infra</b></sub></a><br><sub>Infrastructure</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-observability/SKILL.md"><img src="assets/skills/mnc-observability.png" width="96" alt="mnc-observability"><br><sub><b>observability</b></sub></a><br><sub>Observability</sub></td>
 </tr>
 </table>
 
-### <img src="assets/departments/security.svg" width="28" align="center" alt=""> Security
+### <img src="assets/departments/security.png" width="28" align="center" alt=""> Security
 
 <sub>Threats, vulnerabilities, secrets, supply chain.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-security/SKILL.md"><img src="assets/skills/mnc-security.svg" width="88" alt="mnc-security"><br><sub><b>security</b></sub></a><br><sub>Security review</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-secrets/SKILL.md"><img src="assets/skills/mnc-secrets.svg" width="88" alt="mnc-secrets"><br><sub><b>secrets</b></sub></a><br><sub>Secrets</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-appsec-test/SKILL.md"><img src="assets/skills/mnc-appsec-test.svg" width="88" alt="mnc-appsec-test"><br><sub><b>appsec-test</b></sub></a><br><sub>App security tests</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-supply-chain/SKILL.md"><img src="assets/skills/mnc-supply-chain.svg" width="88" alt="mnc-supply-chain"><br><sub><b>supply-chain</b></sub></a><br><sub>Supply chain</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-maintainer/SKILL.md"><img src="assets/skills/mnc-maintainer.svg" width="88" alt="mnc-maintainer"><br><sub><b>maintainer</b></sub></a><br><sub>Maintainer</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-security/SKILL.md"><img src="assets/skills/mnc-security.png" width="96" alt="mnc-security"><br><sub><b>security</b></sub></a><br><sub>Security review</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-secrets/SKILL.md"><img src="assets/skills/mnc-secrets.png" width="96" alt="mnc-secrets"><br><sub><b>secrets</b></sub></a><br><sub>Secrets</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-appsec-test/SKILL.md"><img src="assets/skills/mnc-appsec-test.png" width="96" alt="mnc-appsec-test"><br><sub><b>appsec-test</b></sub></a><br><sub>App security tests</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-supply-chain/SKILL.md"><img src="assets/skills/mnc-supply-chain.png" width="96" alt="mnc-supply-chain"><br><sub><b>supply-chain</b></sub></a><br><sub>Supply chain</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-maintainer/SKILL.md"><img src="assets/skills/mnc-maintainer.png" width="96" alt="mnc-maintainer"><br><sub><b>maintainer</b></sub></a><br><sub>Maintainer</sub></td>
 </tr>
 </table>
 
-### <img src="assets/departments/review.svg" width="28" align="center" alt=""> Review, release and memory
+### <img src="assets/departments/review.png" width="28" align="center" alt=""> Review, release and memory
 
 <sub>Quality of the whole change, shipping, learning.</sub>
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-review/SKILL.md"><img src="assets/skills/mnc-review.svg" width="88" alt="mnc-review"><br><sub><b>review</b></sub></a><br><sub>Code review</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-refactor/SKILL.md"><img src="assets/skills/mnc-refactor.svg" width="88" alt="mnc-refactor"><br><sub><b>refactor</b></sub></a><br><sub>Refactor</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-verify-done/SKILL.md"><img src="assets/skills/mnc-verify-done.svg" width="88" alt="mnc-verify-done"><br><sub><b>verify-done</b></sub></a><br><sub>Verify done</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-release/SKILL.md"><img src="assets/skills/mnc-release.svg" width="88" alt="mnc-release"><br><sub><b>release</b></sub></a><br><sub>Release</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-memory/SKILL.md"><img src="assets/skills/mnc-memory.svg" width="88" alt="mnc-memory"><br><sub><b>memory</b></sub></a><br><sub>Workspace memory</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-retro/SKILL.md"><img src="assets/skills/mnc-retro.svg" width="88" alt="mnc-retro"><br><sub><b>retro</b></sub></a><br><sub>Retro</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-review/SKILL.md"><img src="assets/skills/mnc-review.png" width="96" alt="mnc-review"><br><sub><b>review</b></sub></a><br><sub>Code review</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-refactor/SKILL.md"><img src="assets/skills/mnc-refactor.png" width="96" alt="mnc-refactor"><br><sub><b>refactor</b></sub></a><br><sub>Refactor</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-verify-done/SKILL.md"><img src="assets/skills/mnc-verify-done.png" width="96" alt="mnc-verify-done"><br><sub><b>verify-done</b></sub></a><br><sub>Verify done</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-release/SKILL.md"><img src="assets/skills/mnc-release.png" width="96" alt="mnc-release"><br><sub><b>release</b></sub></a><br><sub>Release</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-memory/SKILL.md"><img src="assets/skills/mnc-memory.png" width="96" alt="mnc-memory"><br><sub><b>memory</b></sub></a><br><sub>Workspace memory</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-retro/SKILL.md"><img src="assets/skills/mnc-retro.png" width="96" alt="mnc-retro"><br><sub><b>retro</b></sub></a><br><sub>Retro</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-coach/SKILL.md"><img src="assets/skills/mnc-coach.svg" width="88" alt="mnc-coach"><br><sub><b>coach</b></sub></a><br><sub>Coach the user</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-subagents/SKILL.md"><img src="assets/skills/mnc-subagents.svg" width="88" alt="mnc-subagents"><br><sub><b>subagents</b></sub></a><br><sub>Use subagents</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-persistent/SKILL.md"><img src="assets/skills/mnc-persistent.svg" width="88" alt="mnc-persistent"><br><sub><b>persistent</b></sub></a><br><sub>Keep going</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-overnight/SKILL.md"><img src="assets/skills/mnc-overnight.svg" width="88" alt="mnc-overnight"><br><sub><b>overnight</b></sub></a><br><sub>Overnight run</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-tech-writer/SKILL.md"><img src="assets/skills/mnc-tech-writer.svg" width="88" alt="mnc-tech-writer"><br><sub><b>tech-writer</b></sub></a><br><sub>Technical writing</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-coach/SKILL.md"><img src="assets/skills/mnc-coach.png" width="96" alt="mnc-coach"><br><sub><b>coach</b></sub></a><br><sub>Coach the user</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-subagents/SKILL.md"><img src="assets/skills/mnc-subagents.png" width="96" alt="mnc-subagents"><br><sub><b>subagents</b></sub></a><br><sub>Use subagents</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-persistent/SKILL.md"><img src="assets/skills/mnc-persistent.png" width="96" alt="mnc-persistent"><br><sub><b>persistent</b></sub></a><br><sub>Keep going</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-overnight/SKILL.md"><img src="assets/skills/mnc-overnight.png" width="96" alt="mnc-overnight"><br><sub><b>overnight</b></sub></a><br><sub>Overnight run</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-tech-writer/SKILL.md"><img src="assets/skills/mnc-tech-writer.png" width="96" alt="mnc-tech-writer"><br><sub><b>tech-writer</b></sub></a><br><sub>Technical writing</sub></td>
 </tr>
 </table>
 

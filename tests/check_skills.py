@@ -59,8 +59,8 @@ for name in folders:
     for ref in re.findall(r"`(mnc-[a-z0-9-]+)`", body):
         if ref not in folders:
             errors.append(f"{name}: mentions unknown skill {ref}")
-    if not (ROOT / "assets" / "skills" / f"{name}.svg").is_file():
-        errors.append(f"{name}: missing icon assets/skills/{name}.svg")
+    if not (ROOT / "assets" / "skills" / f"{name}.png").is_file():
+        errors.append(f"{name}: missing icon assets/skills/{name}.png")
 
 sys.path.insert(0, str(ROOT / "scripts"))
 import render_rules  # noqa: E402
