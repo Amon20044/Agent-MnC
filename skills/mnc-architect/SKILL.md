@@ -17,12 +17,14 @@ description: 'Write the high-level design: components, boundaries, data flow, th
    - where state lives and who writes it;
    - the three biggest risks and how the design reduces each;
    - what changes in the existing system, and what must not.
-3. Check it against the spec's acceptance criteria. Every criterion must have a home.
-4. Hard-to-undo choices go to `mnc-decision-record`.
+3. If the work has real business rules, run `mnc-ddd` and draw the components along its bounded contexts. Otherwise write "DDD skipped: <reason>".
+4. Check it against the spec's acceptance criteria. Every criterion must have a home.
+5. Run `mnc-principles` on the component split (coupling, cohesion, KISS).
+6. Hard-to-undo choices go to `mnc-decision-record`.
 
 ## Rules
 
-- Prefer boring, proven components the repo already uses.
+- Prefer boring, proven components the repo already uses, and proven libraries over new code (`mnc-library-first`).
 - A new service needs a reason a module cannot satisfy.
 
 ## Log it

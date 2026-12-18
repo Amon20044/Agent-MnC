@@ -16,7 +16,9 @@ description: 'Review a change against the brief, the project''s own rules and co
    2. tests: does a test fail without the change?
    3. security: input handling, auth checks, secrets, injection;
    4. performance: N+1 queries, work in loops, missing pagination;
-   5. readability: names, dead code, comments that lie.
+   5. design: run `mnc-principles` on the diff (coupling, cohesion, KISS, SOLID) and check new code against `libraries.md`;
+   6. readability: names, dead code, comments that lie;
+   7. docs: public changes have doc comments, README and changelog updates (`mnc-tech-writer`).
 4. Write each finding with file and line, severity (blocker, major, minor, nit), why it matters and a suggested fix.
 5. Save to `.mnc/evidence/review.md`. Blockers must be fixed before `mnc-verify-done`.
 

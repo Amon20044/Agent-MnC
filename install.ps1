@@ -1,4 +1,4 @@
-# Installs Agent MNC on Windows: 54 skills, the mnc command and the rules block.
+# Installs Agent MNC on Windows: 61 skills, the mnc command and the rules block.
 # Safe to run twice: a second run changes nothing. Anything that differs is backed
 # up first, and the rules go in one marked block that is replaced on re-run.
 #   .\install.ps1                          set up the agents found

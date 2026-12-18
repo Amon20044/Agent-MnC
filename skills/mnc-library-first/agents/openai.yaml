@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: library first"
+  short_description: "Before writing code for a general problem (dates, parsing, retries, validation, auth, queues), find the..."

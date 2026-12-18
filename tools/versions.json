@@ -9,6 +9,10 @@
     "osv-scanner": "2.x",
     "gitleaks": "8.x",
     "trivy": "0.x",
-    "toxiproxy": "2.x"
+    "toxiproxy": "2.x",
+    "markdownlint-cli2": "0.25.x",
+    "lychee": "0.24.x",
+    "vale": "3.x",
+    "human-os": "commit d3cf1186243b6d89d5089173ded2f11b8ba072d1 (github.com/Amon20044/human-os)"
   }
 }

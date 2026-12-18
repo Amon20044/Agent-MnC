@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: languages"
+  short_description: "Pick the right playbook for the repo's language: official docs, formatter, linter, type checker, test..."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: principles"
+  short_description: "Check a design or a diff against KISS, YAGNI, DRY, SOLID, high cohesion and low coupling, with concrete..."

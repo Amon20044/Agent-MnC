@@ -28,7 +28,7 @@
   <rect width="1280" height="420" rx="24" fill="url(#glow2)"/>
   <text x="640" y="70" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" letter-spacing="6" fill="#A5B4FC" font-weight="600">AN AI-RUN COMPANY OF AGENT SKILLS</text>
   <text x="640" y="158" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="92" font-weight="800" fill="url(#title)" letter-spacing="-2">Agent MNC</text>
-  <text x="640" y="208" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#CBD5E1">13 departments · 54 skills · find, vet, install, use and learn</text>
+  <text x="640" y="208" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#CBD5E1">13 departments · 61 skills · find, vet, install, use and learn</text>
   <text x="640" y="248" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#94A3B8">Gemini CLI · OpenCode · Claude Code · Codex · Antigravity</text>
   <g transform="translate(140.0 300)">
     <rect width="64" height="64" rx="17" fill="url(#bd0)"/>

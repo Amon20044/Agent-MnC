@@ -18,7 +18,9 @@ description: 'Write and verify the low-level design: modules, interfaces with ty
    - run `mnc-code-graph` and check each changed file's fan-in and cycles;
    - if a change touches a file with fan-in of 5 or more, a cycle or a public API, the LLD must use an adapter or extension point instead of an in-place edit;
    - check every interface against the contract from `mnc-api-contract`.
-7. Save to `.mnc/evidence/lld.md`.
+7. Libraries: every general problem in the design points to a row in `.mnc/evidence/libraries.md` (`mnc-library-first`). Code written from scratch needs the user's yes there and its own module.
+8. Principles: run `mnc-principles` on the design and add the kept findings under "Principles".
+9. Save to `.mnc/evidence/lld.md`.
 
 ## Template
 
@@ -37,6 +39,9 @@ description: 'Write and verify the low-level design: modules, interfaces with ty
 
 ## Graph check
 | File | Fan-in | In cycle | Public | Decision (edit / adapter) |
+
+## Principles
+| Part | Principle | Cost if left | Fix |
 ```
 
 ## Log it

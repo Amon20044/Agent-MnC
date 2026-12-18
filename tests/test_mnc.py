@@ -278,5 +278,109 @@ class TestRunUI(unittest.TestCase):
             self.assertIn("citrolabs/ego-lite", r.stdout)
 
 
+
+LLMS = ROOT / "skills" / "mnc-llms-txt" / "scripts" / "llms.py"
+LIBS = ROOT / "skills" / "mnc-library-first" / "scripts" / "libs.py"
+ISO = ROOT / "skills" / "mnc-library-first" / "scripts" / "isolation.py"
+
+
+class TestLlmsTxt(unittest.TestCase):
+    """Offline: a local HTTP server stands in for a docs site."""
+    def test_accepts_markdown_rejects_html(self):
+        llms = load(LLMS, "llms")
+        self.assertTrue(llms.looks_like_llms("text/plain", b"# Site\n\n> summary\n- [A](https://x/a.md)"))
+        self.assertFalse(llms.looks_like_llms("text/html", b"# looks fine"))
+        self.assertFalse(llms.looks_like_llms("text/plain", b"<!doctype html><html>404</html>"))
+        self.assertFalse(llms.looks_like_llms("text/plain", b""))
+
+    def test_candidates(self):
+        llms = load(LLMS, "llms")
+        self.assertEqual(llms.candidates("https://example.com/docs", False),
+                         ["https://example.com/docs/llms.txt", "https://example.com/llms.txt"])
+        self.assertEqual(llms.candidates("https://example.com", True),
+                         ["https://example.com/llms-full.txt", "https://example.com/docs/llms-full.txt"])
+
+    def test_fetch_find_and_miss(self):
+        import http.server
+        import threading
+        with tempfile.TemporaryDirectory() as site, tempfile.TemporaryDirectory() as repo:
+            (Path(site) / "llms.txt").write_text("# Demo\n\n- [Streams](http://x/streams.md): about streams\n- [Files](http://x/f.md)\n")
+            handler = lambda *a, **k: http.server.SimpleHTTPRequestHandler(*a, directory=site, **k)
+            http.server.SimpleHTTPRequestHandler.log_message = lambda *a: None
+            srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
+            threading.Thread(target=srv.serve_forever, daemon=True).start()
+            try:
+                base = f"http://127.0.0.1:{srv.server_address[1]}"
+                r = subprocess.run([sys.executable, str(LLMS), "fetch", base, "--repo", repo], capture_output=True, text=True)
+                self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+                self.assertIn("OK", r.stdout)
+                idx = (Path(repo) / ".mnc" / "docs" / "index.md").read_text()
+                self.assertIn(f"{base}/llms.txt", idx)
+                slug = json.loads((Path(repo) / ".mnc" / "docs" / "index.json").read_text())[0]["slug"]
+                r = subprocess.run([sys.executable, str(LLMS), "find", slug, "stream", "--repo", repo], capture_output=True, text=True)
+                self.assertIn("Streams", r.stdout)
+                self.assertNotIn("Files", r.stdout)
+                r = subprocess.run([sys.executable, str(LLMS), "fetch", base + "/nothing-here", "--full", "--repo", repo],
+                                   capture_output=True, text=True)
+                self.assertEqual(r.returncode, 1)
+                self.assertIn("MISS", r.stdout)
+                self.assertIn("(404)", r.stdout)
+            finally:
+                srv.shutdown()
+                srv.server_close()
+
+    def test_detect(self):
+        with tempfile.TemporaryDirectory() as repo:
+            Path(repo, "package.json").write_text(json.dumps({"dependencies": {"react": "^19"}, "devDependencies": {"vitest": "^3"}}))
+            Path(repo, "requirements.txt").write_text("# pinned\nFastAPI==0.120\n-r other.txt\n")
+            r = subprocess.run([sys.executable, str(LLMS), "detect", "--repo", repo], capture_output=True, text=True)
+            self.assertEqual(r.stdout.split(), ["npm:react", "npm:vitest", "pypi:fastapi"])
+
+
+class TestLibraryFirst(unittest.TestCase):
+    def test_npm_rows_sorted_by_downloads(self):
+        libs = load(LIBS, "libs")
+        objs = [{"package": {"name": "small", "version": "1.0.0", "license": "MIT"}, "downloads": {"monthly": 10}},
+                {"package": {"name": "big", "version": "2.0.0", "date": "2026-11-01T00:00:00Z", "license": "MIT",
+                             "links": {"repository": "https://github.com/a/big"}},
+                 "downloads": {"monthly": 5000}, "dependents": "42"}]
+        rows = libs.npm_rows(objs)
+        self.assertEqual([r["name"] for r in rows], ["big", "small"])
+        self.assertEqual(rows[0]["adoption"], "5,000/month, 42 dependents")
+        self.assertEqual(rows[0]["released"], "2026-11-01")
+        self.assertIn("| big | 2.0.0 |", libs.table("npm", rows, "t"))
+
+    def test_no_search_for_pypi(self):
+        r = subprocess.run([sys.executable, str(LIBS), "search", "pypi", "http"], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("no public search API", r.stderr)
+
+    def test_isolation(self):
+        with tempfile.TemporaryDirectory() as t:
+            mod = Path(t, "app", "libs", "slug")
+            (mod / "tests").mkdir(parents=True)
+            (mod / "tests" / "test_slug.py").write_text("def test_x(): pass\n")
+            (mod / "util.py").write_text("def y(): pass\n")
+            (mod / "__init__.py").write_text("from ..core import x\nfrom .util import y\n")
+            r = subprocess.run([sys.executable, str(ISO), str(mod), "--app-package", "app"], capture_output=True, text=True)
+            self.assertEqual(r.returncode, 1)
+            self.assertIn("outside the module", r.stdout)
+            self.assertIn("README.md is missing", r.stdout)
+            (mod / "__init__.py").write_text("import re\nfrom .util import y\n")
+            (mod / "README.md").write_text("# slug\n")
+            r = subprocess.run([sys.executable, str(ISO), str(mod), "--app-package", "app"], capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0, r.stdout)
+            js = Path(t, "js", "lib")
+            js.mkdir(parents=True)
+            (js / "index.ts").write_text("import x from '../../src/app'\nimport z from 'zod'\nimport { a } from '@app/core'\n")
+            (js / "index.test.ts").write_text("test")
+            (js / "README.md").write_text("# lib")
+            r = subprocess.run([sys.executable, str(ISO), str(js), "--app-package", "@app"], capture_output=True, text=True)
+            self.assertEqual(r.returncode, 1)
+            self.assertIn("'../../src/app'", r.stdout)
+            self.assertIn("the app's own '@app/core'", r.stdout)
+            self.assertNotIn("zod", r.stdout)
+
+
 if __name__ == "__main__":
     unittest.main()

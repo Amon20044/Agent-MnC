@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: llms.txt"
+  short_description: "Fetch the live llms.txt (and llms-full.txt) for each language, framework and library the repo uses, cache..."

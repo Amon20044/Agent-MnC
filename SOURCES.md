@@ -21,6 +21,10 @@ What Agent MNC is built on, with links to the official pages. Things we ran and 
 - npm range syntax: https://github.com/npm/node-semver
 - PyPI JSON API: https://docs.pypi.org/api/json/ (CHECKED)
 - Version specifiers (PEP 440): https://packaging.python.org/en/latest/specifications/version-specifiers/
+- llms.txt proposal: https://llmstxt.org . `mnc-llms-txt` (CHECKED 18 Dec 2026: fetched https://nodejs.org/llms.txt and https://kotlinlang.org/llms.txt; reported misses with the status of each URL tried). Other sites in the language playbooks were not checked from our build machine and are marked so.
+- npm registry search (`/-/v1/search`, which returns monthly downloads and dependents), crates.io API and the Go module proxy (`/<module>/@latest`): CHECKED by `libs.py`. pypistats.org for PyPI downloads: not reachable from our build machine, so the script reports "unknown" when it can't reach it. Untested against the live service.
+- Diataxis documentation framework: https://diataxis.fr . Keep a Changelog: https://keepachangelog.com/en/1.1.0/ . Semantic Versioning: https://semver.org
+- Human OS by Amon20044 (MIT): https://github.com/Amon20044/human-os . `mnc-human-os` installs it pinned to commit d3cf1186243b6d89d5089173ded2f11b8ba072d1, only with the user's yes. CHECKED: the `mnc-vet` scan of `skills/human-os` at that commit found 0 high and 1 medium finding (no license file inside the skill folder; the repo root is MIT). The `mnc vendor add` command in the skill was run into a throwaway home folder: it installed, pinned and linked the skill.
 - The rest of the tool table, with links, is in [tools/guide.md](tools/guide.md).
 
 ## Standards

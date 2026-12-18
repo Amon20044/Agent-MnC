@@ -20,6 +20,8 @@ Every department reads this before it picks a tool.
 | Load | [k6](https://k6.io) (template in `mnc-load`) | Thresholds taken from the SLOs | Local or staging only |
 | Resilience | [Toxiproxy](https://github.com/Shopify/toxiproxy) | Latency, drops and timeouts between services | Local or staging only |
 | Code security | [Semgrep](https://semgrep.dev) on every PR, [CodeQL](https://codeql.github.com) on main | Injection, auth and unsafe patterns | False positives need a human look |
+| Pick a library instead of new code | `mnc-library-first` scripts: `libs.py` (npm, crates.io search; npm, PyPI, crates.io, Go info) and `isolation.py` | Before writing code for a general problem; checking a from-scratch module can become a library | Downloads include transitive installs; PyPI and Go have no search API; PyPI downloads need pypistats.org |
+| Live docs | `mnc-llms-txt` script `llms.py` (llms.txt and llms-full.txt), then `mnc-docs-version` | Current docs for each language, framework and library | Many projects publish no llms.txt; it usually describes the latest release |
 | Latest versions that fit together | `mnc-maintainer` script (npm and PyPI), then `npm ls --all` or `pip check` and the test suite on a branch | Before writing code, before upgrades and releases | Proves declared ranges fit, not that the code runs |
 | Dependencies and images | [OSV-Scanner](https://github.com/google/osv-scanner), [Trivy](https://trivy.dev), [Syft](https://github.com/anchore/syft) and [Grype](https://github.com/anchore/grype) | Known vulnerabilities, SBOM per release | Known issues only |
 | Secrets | [gitleaks](https://github.com/gitleaks/gitleaks), also as a pre-commit hook | Keys and tokens in code and history | - |
@@ -28,6 +30,8 @@ Every department reads this before it picks a tool.
 | CI/CD | GitHub Actions, [actionlint](https://github.com/rhysd/actionlint), [act](https://github.com/nektos/act), [Renovate](https://github.com/renovatebot/renovate), [release-please](https://github.com/googleapis/release-please) | Pipelines, local runs, updates, versions | Pin actions by commit SHA |
 | Observability | [OpenTelemetry](https://opentelemetry.io), Prometheus, Grafana | Traces and metrics in the local stack | - |
 | Code graph | `mnc-code-graph` script, or dependency-cruiser, madge, pydeps, import-linter, `go list -deps`, jdeps, ast-grep | Blast radius, cycles, edit or adapter | Misses dynamic imports |
+| Documentation | [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2), [lychee](https://github.com/lycheeverse/lychee) for links, [Vale](https://vale.sh) for prose style, the language's doc generator (TypeDoc, Sphinx or MkDocs, godoc, rustdoc, Dokka, DocFX, DocC) | `mnc-tech-writer` checks before a release | Vale needs a style config in the repo |
+| Talking to the user | [Human OS](https://github.com/Amon20044/human-os) (`mnc-human-os`), installed pinned with the user's yes | Every answer, question and trade-off the user reads | Shapes words and reasoning; does not replace checks or approvals |
 | Find skills and servers | `mnc-scout` script (MCP Registry, GitHub), `npx skills find` | Candidates for a department | Lists only; vet before install |
 
 ## UI and UX standards (checked by `mnc-ux-review`)
@@ -43,8 +47,8 @@ Every department reads this before it picks a tool.
 | Mode | Minimum kit |
 |---|---|
 | startup | the repo's unit runner, one smoke test |
-| fast | `mnc-maintainer` check, unit, regression (golden files), contract lint, code graph |
-| medium | fast + ego lite journeys with axe, Semgrep, OSV-Scanner, gitleaks, actionlint |
+| fast | `libs.py` library check, `llms.py` live docs, `mnc-maintainer` check, unit, regression (golden files), contract lint, code graph |
+| medium | fast + ego lite journeys with axe, Semgrep, OSV-Scanner, gitleaks, actionlint, markdownlint-cli2 and lychee |
 | hardcore | medium + k6, Toxiproxy, ZAP baseline, Stryker or mutmut, Syft and Grype, tested rollback |
 
 ## UI checks and the CI pipeline

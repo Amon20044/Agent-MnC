@@ -30,6 +30,7 @@
     },
     "design": {
       "evidence": [
+        "libraries.md",
         "lld.md",
         "dependencies.md"
       ],
@@ -115,7 +116,8 @@
         "mnc-ceo",
         "mnc-brief",
         "mnc-mode",
-        "mnc-pick-model"
+        "mnc-pick-model",
+        "mnc-human-os"
       ]
     },
     {
@@ -130,7 +132,8 @@
         "mnc-scout",
         "mnc-vet",
         "mnc-install",
-        "mnc-skill-smith"
+        "mnc-skill-smith",
+        "mnc-library-first"
       ]
     },
     {
@@ -158,7 +161,9 @@
       "skills": [
         "mnc-research",
         "mnc-docs-version",
-        "mnc-learn"
+        "mnc-learn",
+        "mnc-llms-txt",
+        "mnc-languages"
       ]
     },
     {
@@ -174,7 +179,9 @@
         "mnc-lld",
         "mnc-api-contract",
         "mnc-data-model",
-        "mnc-code-graph"
+        "mnc-code-graph",
+        "mnc-ddd",
+        "mnc-principles"
       ]
     },
     {
@@ -297,7 +304,8 @@
         "mnc-coach",
         "mnc-subagents",
         "mnc-persistent",
-        "mnc-overnight"
+        "mnc-overnight",
+        "mnc-tech-writer"
       ]
     }
   ]

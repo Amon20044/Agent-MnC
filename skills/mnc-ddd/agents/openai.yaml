@@ -1,0 +1,3 @@
+interface:
+  display_name: "MNC: DDD"
+  short_description: "Model the domain before the code: ubiquitous language, bounded contexts, aggregates with their invariants,..."

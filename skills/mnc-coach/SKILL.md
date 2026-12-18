@@ -11,6 +11,8 @@ The user decides. Your job is to make sure they decide with the facts.
 
 ## Procedure
 
+Write every message with `mnc-human-os` (its Judgment and Learning guides fit here).
+
 1. Read the explanation level in `.mnc/memory/user.md`: quiet (one line per gate), normal (what and why), teach (what, why and the concept behind it).
 2. At each gate, say: what was done, what the evidence shows, what comes next.
 3. When the user's chosen approach has a real cost, say it once, plainly, with the alternative:

@@ -12,8 +12,9 @@ Search operators ("Google dorks") make research fast and exact. Here they are us
 ## Procedure
 
 1. Search the repo first (`rg`, `git log -S`). Prior art in the repo beats the web.
-2. Write the question in one line, with the library and its exact version.
-3. Search with operators. Useful patterns:
+2. For a library or framework question, start with its live llms.txt (`mnc-llms-txt`). Search the web for what it does not cover.
+3. Write the question in one line, with the library and its exact version.
+4. Search with operators. Useful patterns:
 
 | Goal | Query pattern |
 |---|---|
@@ -25,9 +26,9 @@ Search operators ("Google dorks") make research fast and exact. Here they are us
 | Exclude noise | `-site:pinterest.com -site:medium.com` |
 | A title match | `intitle:"release notes" <library> <version>` |
 
-4. Open the pages themselves. Snippets are not sources.
-5. Need two sources for anything the design relies on, one of them official.
-6. Append to `.mnc/evidence/references.md`: claim, URL, date read, version it applies to.
+5. Open the pages themselves. Snippets are not sources.
+6. Need two sources for anything the design relies on, one of them official.
+7. Append to `.mnc/evidence/references.md`: claim, URL, date read, version it applies to.
 
 ## Scope
 
