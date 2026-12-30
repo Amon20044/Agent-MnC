@@ -1,12 +1,12 @@
 <div align="center">
 
-<img alt="Agent MNC. 61 agent skills in 13 departments that find, vet, install and learn the best tools for every job." src="assets/banner.png" width="100%">
+<img alt="Agent MNC. 66 agent skills in 13 departments that find, vet, install and learn the best tools for every job." src="assets/banner.png" width="100%">
 
 <br/>
 
 [![Tests](https://img.shields.io/github/actions/workflow/status/Amon20044/agent-MnC/test.yml?branch=main&style=flat-square&label=tests&logo=github)](https://github.com/Amon20044/agent-MnC/actions/workflows/test.yml)
-[![Agent Skills](https://img.shields.io/badge/Agent_Skills-61-6366F1?style=flat-square)](#-the-61-skills)
-[![Departments](https://img.shields.io/badge/departments-13-8B5CF6?style=flat-square)](#-the-61-skills)
+[![Agent Skills](https://img.shields.io/badge/Agent_Skills-66-6366F1?style=flat-square)](#-the-66-skills)
+[![Departments](https://img.shields.io/badge/departments-13-8B5CF6?style=flat-square)](#-the-66-skills)
 [![Agents](https://img.shields.io/badge/Gemini_CLI%20·%20OpenCode%20·%20Claude_Code%20·%20Codex%20·%20Antigravity-1F1E1D?style=flat-square)](#-install)
 [![Local only](https://img.shields.io/badge/data-stays_on_your_machine-1f883d?style=flat-square)](PRIVACY.md)
 [![Stars](https://img.shields.io/github/stars/Amon20044/agent-MnC?style=flat-square&logo=github&color=6366F1)](https://github.com/Amon20044/agent-MnC/stargazers)
@@ -18,7 +18,7 @@
 **[🧭&nbsp;Pick a skill](#-pick-a-skill)** &nbsp;·&nbsp;
 **[🔁&nbsp;The core loop](#-the-core-loop-find-vet-install-use-learn)** &nbsp;·&nbsp;
 **[🎚️&nbsp;Modes](#%EF%B8%8F-four-modes)** &nbsp;·&nbsp;
-**[🧰&nbsp;The 61 skills](#-the-61-skills)** &nbsp;·&nbsp;
+**[🧰&nbsp;The 66 skills](#-the-66-skills)** &nbsp;·&nbsp;
 **[🛠️&nbsp;Tool guide](tools/guide.md)** &nbsp;·&nbsp;
 **[🔒&nbsp;Privacy](PRIVACY.md)** &nbsp;·&nbsp;
 **[🧹&nbsp;Uninstall](#-uninstall)**
@@ -31,15 +31,16 @@
 
 ## ⚡ What is this?
 
-Your coding agent, run like a company. **61 Agent Skills in 13 departments** (front office, procurement, strategy, research, architecture, frontend, backend, QA, evals, simulation, DevOps, security, review) that plan, research, design, build, test, simulate, secure, review and ship, with a gate and an evidence file between phases.
+Your coding agent, run like a company. **66 Agent Skills in 13 departments** (front office, procurement, strategy, research, architecture, frontend, backend, QA, evals, simulation, DevOps, security, review) that plan, research, design, build, test, simulate, secure, review and ship, with a gate and an evidence file between phases.
 
 The part most setups miss: **the agent finds its own tools, safely.** When a department lacks a skill, MCP server, extension or CLI, it searches for the best one, checks it for red flags, asks you, installs it under that department pinned to a commit, logs every use in a local ledger, and writes new skills from what it learns. All of it carries over to the next session.
 
-- 🏢 **13 departments, 61 skills.** A routing table in your agent's rules file says which skill fits which task. You can still name one.
+- 🏢 **13 departments, 66 skills.** A routing table in your agent's rules file says which skill fits which task. You can still name one.
 - 🔁 **Find, vet, install, use, learn.** `mnc-scout` searches the MCP Registry, the skills directory and GitHub. `mnc-vet` scans for red flags. `mnc vendor add` installs only with `--approved`, pinned to a commit and hashed. `mnc ledger` shows what each department installed and used.
 - 🎚️ **Four modes:** startup, fast, medium, hardcore. Fast is the default and still checks dependencies, reads the docs, writes a short LLD and contract, and runs a code-graph check that decides between editing in place and adding an adapter.
 - 📚 **Libraries first, live docs always.** `mnc-library-first` compares the most adopted libraries live from npm, PyPI, crates.io and the Go proxy before any code is written. Code built from scratch needs a reason and your yes, and goes in its own module that can become a library later. `mnc-llms-txt` fetches each library's live `llms.txt` and reads only the pages the task needs.
 - 📐 **Design that holds up.** HLD, DDD (bounded contexts, aggregates, events), a typed LLD, and a KISS, YAGNI and SOLID check that flags only what costs something. `mnc-languages` has playbooks for 10 languages.
+- 🎨 **A frontend department that learns your taste.** `mnc-design-system` keeps every colour and size in one place, for any brand, and turns your corrections into rules a lint can check. The rules live in your repo, change when you change your mind, and never spill into your other projects. Beside it: honest dashboards, house icons that move once when chosen, code-drawn graphics for 404 and empty screens, and display settings for text size and easy reading. A new feature starts with a moodboard and follows an [eight-phase sequence](skills/mnc-frontend-ui/references/design-sequence.md), which also names ten outside design skills as references (none bundled). The [library and site list](skills/mnc-frontend-ui/references/libraries-and-sites.md) says when *not* to use each one.
 - ✍️ **Docs like a technical writer.** `mnc-tech-writer` writes the README, how-tos, reference, doc comments and changelog, and runs every example.
 - 💬 **Talks like a person.** `mnc-human-os` uses [Human OS](https://github.com/Amon20044/human-os) for every message to you: the answer first, plain words, an honest second opinion. It installs pinned, with your yes.
 - 🔄 **A maintainer before any code.** `mnc-maintainer` finds the latest version of each dependency and checks that the set fits together (peer ranges, engines, Python pins) before work starts.
@@ -69,6 +70,11 @@ The part most setups miss: **the agent finds its own tools, safely.** When a dep
 | Write the docs for a change | `use mnc-tech-writer` |
 | Get the latest dependency versions that work together | `use mnc-maintainer` |
 | Decide between editing a file and adding an adapter | `use mnc-code-graph on <file>` |
+| Start a design system, or make a correction stick | `use mnc-design-system` |
+| Start a new feature from a moodboard | `use mnc-frontend-ui, start with a moodboard for <feature>` |
+| Build a dashboard people can read quickly | `use mnc-dashboard for <the decisions>` |
+| Make 404, empty and error screens | `use mnc-graphics` |
+| Plan a user journey on one page | `use mnc-ux-plan for <journey>` |
 | Write UI journeys and run them in ego lite | `use mnc-e2e` |
 | Load test against your SLOs | `use mnc-load` |
 | Prove it is done before you merge | `use mnc-verify-done` |
@@ -115,7 +121,7 @@ The repo also carries the manifests for each agent's own plugin system: `gemini-
 
 | Where | What | Read by |
 |---|---|---|
-| `~/.agents/skills/mnc-*` | the 61 skills | Gemini CLI, OpenCode, Codex, Antigravity |
+| `~/.agents/skills/mnc-*` | the 66 skills | Gemini CLI, OpenCode, Codex, Antigravity |
 | `~/.claude/skills/mnc-*` | the same skills, if you use Claude Code | Claude Code |
 | `~/.gemini/GEMINI.md`, `~/.config/opencode/AGENTS.md`, `~/.claude/CLAUDE.md`, `$CODEX_HOME/AGENTS.md` | one marked block of rules (`<!-- BEGIN agent-mnc -->`); your own lines stay | each agent |
 | `~/.mnc/` | the `mnc` command, `departments.json`, the tool guide; later your ledger, lockfile and vendored tools | `mnc` |
@@ -161,7 +167,7 @@ security            1   1       0   2      0      0  -
 
 `mnc gate <phase>` checks that the phase's evidence file exists in `.mnc/evidence/` before the agent moves on. `mnc gate --all` checks the whole task for the current mode.
 
-## 🧰 The 61 skills
+## 🧰 The 66 skills
 
 ### <img src="assets/departments/front-office.png" width="28" align="center" alt=""> Front office
 
@@ -237,14 +243,21 @@ security            1   1       0   2      0      0  -
 
 ### <img src="assets/departments/frontend.png" width="28" align="center" alt=""> Frontend
 
-<sub>UI code, UX quality, accessibility, motion.</sub>
+<sub>Design system, UI code, dashboards, icons and graphics, motion, accessibility, UX quality.</sub>
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-design-system/SKILL.md"><img src="assets/skills/mnc-design-system.png" width="96" alt="mnc-design-system"><br><sub><b>design-system</b></sub></a><br><sub>One source</sub></td>
 <td align="center" valign="top" width="16%"><a href="skills/mnc-frontend-ui/SKILL.md"><img src="assets/skills/mnc-frontend-ui.png" width="96" alt="mnc-frontend-ui"><br><sub><b>frontend-ui</b></sub></a><br><sub>Build the UI</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-ux-review/SKILL.md"><img src="assets/skills/mnc-ux-review.png" width="96" alt="mnc-ux-review"><br><sub><b>ux-review</b></sub></a><br><sub>Review the UX</sub></td>
-<td align="center" valign="top" width="16%"><a href="skills/mnc-frontend-a11y/SKILL.md"><img src="assets/skills/mnc-frontend-a11y.png" width="96" alt="mnc-frontend-a11y"><br><sub><b>frontend-a11y</b></sub></a><br><sub>Accessibility</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-dashboard/SKILL.md"><img src="assets/skills/mnc-dashboard.png" width="96" alt="mnc-dashboard"><br><sub><b>dashboard</b></sub></a><br><sub>Honest charts</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-icons/SKILL.md"><img src="assets/skills/mnc-icons.png" width="96" alt="mnc-icons"><br><sub><b>icons</b></sub></a><br><sub>House icons</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-graphics/SKILL.md"><img src="assets/skills/mnc-graphics.png" width="96" alt="mnc-graphics"><br><sub><b>graphics</b></sub></a><br><sub>404 and empty</sub></td>
 <td align="center" valign="top" width="16%"><a href="skills/mnc-motion/SKILL.md"><img src="assets/skills/mnc-motion.png" width="96" alt="mnc-motion"><br><sub><b>motion</b></sub></a><br><sub>Motion</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-frontend-a11y/SKILL.md"><img src="assets/skills/mnc-frontend-a11y.png" width="96" alt="mnc-frontend-a11y"><br><sub><b>frontend-a11y</b></sub></a><br><sub>Accessibility</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-ux-review/SKILL.md"><img src="assets/skills/mnc-ux-review.png" width="96" alt="mnc-ux-review"><br><sub><b>ux-review</b></sub></a><br><sub>Review the UX</sub></td>
+<td align="center" valign="top" width="16%"><a href="skills/mnc-ux-plan/SKILL.md"><img src="assets/skills/mnc-ux-plan.png" width="96" alt="mnc-ux-plan"><br><sub><b>ux-plan</b></sub></a><br><sub>Only when asked</sub></td>
 </tr>
 </table>
 
@@ -369,10 +382,15 @@ security            1   1       0   2      0      0  -
 | [`mnc-api-contract`](skills/mnc-api-contract/SKILL.md) | Architecture | Write or update the API contract first (OpenAPI, JSON Schema, GraphQL or protobuf), lint it, and version breaking changes. |
 | [`mnc-data-model`](skills/mnc-data-model/SKILL.md) | Architecture | Design tables, indexes and migrations with a rollback path, using expand-then-contract for live systems. |
 | [`mnc-code-graph`](skills/mnc-code-graph/SKILL.md) | Architecture | Build a dependency graph of the repo and compute fan-in, fan-out, import cycles and the blast radius of a change, to decide between editing in place and adding an adapter. |
-| [`mnc-frontend-ui`](skills/mnc-frontend-ui/SKILL.md) | Frontend | Build UI with the project's design tokens and components, every state covered (empty, loading, error, success), responsive at 375, 768 and 1440 px. |
+| [`mnc-design-system`](skills/mnc-design-system/SKILL.md) | Frontend | Set up or extend a design system that works for any brand: tokens as the single source, surfaces, type and spacing scales, a gallery, a scaffold command, a design lint, and a loop that turns feedback into rules. |
+| [`mnc-frontend-ui`](skills/mnc-frontend-ui/SKILL.md) | Frontend | Build UI with the project's design tokens and components: quiet surfaces, clear text hierarchy, parts that wrap any content, a moodboard for each new feature, every state covered (empty, loading, error, partial, success), responsive at 375, 768 and 1440 px. |
+| [`mnc-dashboard`](skills/mnc-dashboard/SKILL.md) | Frontend | Design and build dashboards and charts that are honest and quick to read: number cards, funnels, trends, rankings, maps, tables, and boards people can rearrange. |
+| [`mnc-icons`](skills/mnc-icons/SKILL.md) | Frontend | Draw a custom icon set in one house style, with one small movement when an icon becomes active. |
+| [`mnc-graphics`](skills/mnc-graphics/SKILL.md) | Frontend | Make small procedural graphics for 404, empty, no results, error, offline, no access and all-done screens: one seeded dot field around the feature's own icon, light enough to inline. |
+| [`mnc-motion`](skills/mnc-motion/SKILL.md) | Frontend | Add purposeful UI motion: one movement language, short and interruptible transitions, icons that answer when they become active, figures that roll, code entry and sign-in steps, with reduced-motion support and no layout jank. |
+| [`mnc-frontend-a11y`](skills/mnc-frontend-a11y/SKILL.md) | Frontend | Fix accessibility issues to WCAG 2.2 AA (semantics, labels, keyboard, focus, contrast, motion) and add display settings: text size, easy reading, more contrast, less motion. |
 | [`mnc-ux-review`](skills/mnc-ux-review/SKILL.md) | Frontend | Check a UI against standard UX principles: Nielsen's 10 heuristics, WCAG 2.2 AA, Core Web Vitals and state coverage, with screenshots at three sizes. |
-| [`mnc-frontend-a11y`](skills/mnc-frontend-a11y/SKILL.md) | Frontend | Fix accessibility issues to WCAG 2.2 AA: semantics, labels, keyboard, focus, contrast, motion. |
-| [`mnc-motion`](skills/mnc-motion/SKILL.md) | Frontend | Add purposeful UI motion: short, interruptible transitions that explain change, with reduced-motion support and no layout jank. |
+| [`mnc-ux-plan`](skills/mnc-ux-plan/SKILL.md) | Frontend | Plan a user journey as the smallest set of screens and show it as one HTML page people can open. |
 | [`mnc-backend-api`](skills/mnc-backend-api/SKILL.md) | Backend | Build or change API endpoints from the contract: validation at the edge, idempotent writes, timeouts, structured errors and logs with request IDs. |
 | [`mnc-backend-data`](skills/mnc-backend-data/SKILL.md) | Backend | Write data access code that is correct and fast: transactions, no N+1 queries, indexes that match queries, safe migrations, tested against a real database. |
 | [`mnc-integrations`](skills/mnc-integrations/SKILL.md) | Backend | Integrate third-party APIs and webhooks safely: wrapped in an adapter, faked in tests, verified signatures, retries and dead-letter handling. |

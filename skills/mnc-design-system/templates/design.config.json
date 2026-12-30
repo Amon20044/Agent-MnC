@@ -1,0 +1,9 @@
+{
+  "product": "Your product",
+  "brand": { "default": "neutral", "guidelines": "", "decided": false },
+  "tokens": ["src/design"],
+  "generated": ["src/components/ui"],
+  "icons": { "import": "@/components/icons", "door": "src/components/icons/index.ts", "libraries": ["lucide-react"], "grid": 24, "stroke": 1.6 },
+  "limits": { "smallestTextPx": 12, "touchTargetPx": 44, "gridUnitPx": 4 },
+  "viewports": [375, 768, 1440]
+}

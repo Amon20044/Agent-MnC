@@ -21,8 +21,9 @@ Memory lives in `.mnc/memory/` in the repo, so every agent and every session rea
 1. At the start of a task, read all four files.
 2. When the user corrects you, add the rule in their words to `do.md` or `dont.md` the same turn.
 3. When a lesson repeats twice, add it, with the evidence file that shows it.
-4. Each file stays under about 60 lines. Merge or delete stale lines. Date every line.
-5. Never store secrets, personal data, or guesses about the user's personality. `user.md` holds working preferences they stated or showed, nothing else.
+4. Lessons belong to this project. Do not carry them into another one, or into a shared skill, without the user's yes. When the user changes their mind, the new rule replaces the old one.
+5. Each file stays under about 60 lines. Merge or delete stale lines. Date every line.
+6. Never store secrets, personal data, or guesses about the user's personality. `user.md` holds working preferences they stated or showed, nothing else.
 
 ## Log it
 

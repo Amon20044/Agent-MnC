@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "modes": {
     "startup": "Ship as soon as possible: one-paragraph brief, build, smoke test, ship.",
     "fast": "Default. Research the docs, LLD, contract first, code-graph check, unit and regression tests.",
@@ -191,12 +191,17 @@
         "#EC4899",
         "#BE185D"
       ],
-      "summary": "UI code, UX quality, accessibility, motion",
+      "summary": "Design system, UI code, dashboards, icons and graphics, motion, accessibility, UX quality",
       "skills": [
+        "mnc-design-system",
         "mnc-frontend-ui",
-        "mnc-ux-review",
+        "mnc-dashboard",
+        "mnc-icons",
+        "mnc-graphics",
+        "mnc-motion",
         "mnc-frontend-a11y",
-        "mnc-motion"
+        "mnc-ux-review",
+        "mnc-ux-plan"
       ]
     },
     {

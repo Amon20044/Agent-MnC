@@ -1,0 +1,13 @@
+{
+  "about": "What people taught us about this product. It belongs to this project only. The two rules below are examples: delete them when you have your own.",
+  "rules": [
+    { "id": "say-it-once", "rule": "No text that repeats a label, a heading or the chart below.", "why": "Example. Replace with what your team tells you.", "added": "2026-12-29" },
+    {
+      "id": "no-filler-links",
+      "rule": "The card or row is the link. No \"View details\" beside it.",
+      "why": "Example of a rule with a check.",
+      "added": "2026-12-29",
+      "check": { "files": "\\.(tsx|jsx|vue|svelte|html)$", "pattern": "\\b(View|See|Show) (all )?(details|more)\\b|\\bClick here\\b", "flags": "i", "fix": "Make the whole card the link, or name the place it opens." }
+    }
+  ]
+}

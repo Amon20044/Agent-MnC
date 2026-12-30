@@ -1,0 +1,37 @@
+/* MNC icon motion. One movement language for a whole icon set.
+   In the SVG, mark the signature shape with data-soft and the one moving detail with data-move="<name>":
+     draw   a line draws itself (give the path pathLength="1")
+     pop    grows into place          rise   comes up          drop   comes down
+     slide  comes in from the side    turn   a clock hand      swing  a bell
+   `turn` and `swing` need the point they turn around: style="transform-origin: 12px 12px" in the icon's own grid.
+   It plays when an ancestor becomes the current page, opens, is chosen, or has data-play. */
+:root { --icon-time: 420ms; --icon-spring: cubic-bezier(0.34, 1.56, 0.64, 1); --icon-ease: cubic-bezier(0.22, 1, 0.36, 1); }
+
+[data-soft] { opacity: var(--icon-soft, 0.14); color: var(--icon-accent, currentColor); transform: translate(1.5px, 1.5px); transform-box: fill-box; transform-origin: center; transition: transform 260ms var(--icon-ease), opacity 160ms; }
+:is(a, button):hover [data-soft] { transform: none; }
+
+[data-move] { transform-box: fill-box; transform-origin: center; }
+[data-move="turn"], [data-move="swing"] { transform-box: view-box; }
+
+:is([aria-current="page"], [aria-expanded="true"], [aria-pressed="true"], [data-play]) {
+  & [data-soft] { --icon-soft: 0.6; transform: none; animation: icon-settle var(--icon-time) var(--icon-spring); }
+  & [data-move] { animation: var(--icon-time) var(--icon-ease) 60ms backwards; }
+  & [data-move="draw"] { animation-name: icon-draw; }
+  & [data-move="pop"] { animation-name: icon-pop; animation-timing-function: var(--icon-spring); }
+  & [data-move="rise"] { animation-name: icon-rise; }
+  & [data-move="drop"] { animation-name: icon-drop; }
+  & [data-move="slide"] { animation-name: icon-slide; }
+  & [data-move="turn"] { animation-name: icon-turn; animation-timing-function: var(--icon-spring); }
+  & [data-move="swing"] { animation-name: icon-swing; animation-timing-function: ease-in-out; }
+}
+
+@keyframes icon-settle { from { transform: translate(3px, 3px) scale(0.86); } }
+@keyframes icon-draw { from { stroke-dasharray: 1 1; stroke-dashoffset: 1; } to { stroke-dasharray: 1 1; stroke-dashoffset: 0; } }
+@keyframes icon-pop { from { transform: scale(0.4); opacity: 0; } }
+@keyframes icon-rise { from { transform: translateY(3.5px); opacity: 0; } }
+@keyframes icon-drop { from { transform: translateY(-3.5px); opacity: 0; } }
+@keyframes icon-slide { from { transform: translateX(-3.5px); opacity: 0; } }
+@keyframes icon-turn { from { transform: rotate(-90deg); } }
+@keyframes icon-swing { 20% { transform: rotate(13deg); } 45% { transform: rotate(-9deg); } 70% { transform: rotate(5deg); } 88% { transform: rotate(-2deg); } }
+
+@media (prefers-reduced-motion: reduce) { [data-soft], [data-move] { animation: none !important; transition: none !important; } }

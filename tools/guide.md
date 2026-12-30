@@ -12,6 +12,8 @@ Every department reads this before it picks a tool.
 | UI checks, by hand and automated | [ego lite](https://github.com/citrolabs/ego-lite) (`npx skills add citrolabs/ego-lite`, `ego-browser` skill), the only browser tool here | Clicking through a flow while you build; journey scripts re-run with `ego-browser nodejs < file.mjs` and `mnc-e2e`'s `run_ui.py` | macOS and Windows only, no Linux build yet and no documented headless mode, so GitHub-hosted CI runners cannot run it (see below); it can use your real logins, so work in a signed-out Task Space |
 | Accessibility | [axe-core](https://github.com/dequelabs/axe-core), injected into the page by ego lite (`mnc-e2e` template `a11y.mjs`) | Key screens in the journey run | Finds only part of the issues; add a keyboard pass; a strict Content Security Policy can block it |
 | Web performance | LCP and CLS read in the page by ego lite (`a11y.mjs`); INP by hand in developer tools | A budget per key screen | Lab numbers on your machine, not real users |
+| UI parts, charts, motion, icons | The list in `mnc-frontend-ui` (`references/libraries-and-sites.md`): shadcn/ui, Base UI, Recharts, Motion, Lucide and others, with licences | Picking three or four that fit the repo | Check versions with `mnc-maintainer`; each row says when not to use it |
+| Design rules | `design-lint.mjs` template in `mnc-design-system` | Raw colours, odd sizes, lost focus rings and every learned rule with a pattern | Reads text, not pictures: `mnc-ux-review` still looks at the screen |
 | Unit and component | The repo's runner: Vitest, Jest, pytest, go test, JUnit; Testing Library | Logic and components | - |
 | API contracts | [Spectral](https://github.com/stoplightio/spectral), [Schemathesis](https://github.com/schemathesis/schemathesis), [Pact](https://pact.io), `buf` | Lint the spec, fuzz the API from it, check consumers | Needs an OpenAPI, schema or proto file |
 | Backend regressions | Golden-file tests, [Testcontainers](https://testcontainers.com), WireMock or MSW | Every bug fix and refactor, with a real database | Docker needed for Testcontainers |
@@ -41,6 +43,7 @@ Every department reads this before it picks a tool.
 - Core Web Vitals in the good range: LCP under 2.5 s, INP under 200 ms, CLS under 0.1.
 - Empty, loading, error and success states on every screen; responsive at 375, 768 and 1440 px.
 - One spacing scale and one type scale, from the design tokens.
+- The look loop: open every picture, take one thing away, look again, three rounds at most.
 
 ## Which mode needs which tools
 

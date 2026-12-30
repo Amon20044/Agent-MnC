@@ -22,10 +22,27 @@ description: 'Check a UI against standard UX principles: Nielsen''s 10 heuristic
 4. Heuristics, each a yes or no with a note:
    1. visibility of system status; 2. match with the real world; 3. user control and freedom; 4. consistency; 5. error prevention; 6. recognition over recall; 7. flexibility; 8. minimal design; 9. clear error messages with a way out; 10. help where needed.
 5. WCAG 2.2 AA spot checks: text contrast 4.5:1 (3:1 for large text), targets at least 24 by 24 px, no information by color alone, motion can be reduced.
-6. Write `.mnc/evidence/ui-review.md`: issues by severity (blocker, major, minor), each with its screenshot and the fix.
+6. Do the look loop below.
+7. Write `.mnc/evidence/ui-review.md`: issues by severity (blocker, major, minor), each with its screenshot and the fix.
+
+## The look loop (three rounds at most)
+
+Passing checks do not make a screen good. Open every picture and answer:
+
+1. What do I see first, and is it the right thing?
+2. What repeats? Is a label, a heading or a number said twice?
+3. What can I take away? If nobody would miss it, remove it.
+4. Does anything touch, clip or wrap badly? Is any space empty by accident? Do edges line up?
+5. Do the greys and the strong ink say what matters, in light and in dark?
+
+Fix, take new pictures, look again. Stop when a round finds nothing, or after three rounds, and say what is left.
+
+Measure what eyes miss, inside the page: the page scrolling sideways, cards that scroll inside themselves (`scrollHeight > clientHeight`), text under 12 px, targets under 24 px, and content that jumps between loading and ready.
 
 ## Rules
 
+- Say which pictures you opened. A review without looking is not a review.
+- If a screen could not be checked, say so. Do not call it done.
 - Automated scans find only part of accessibility issues. The keyboard pass is not optional in medium and hardcore.
 
 ## Log it

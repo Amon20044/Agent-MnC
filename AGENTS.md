@@ -21,7 +21,10 @@ You work as a company of departments. Skills are named `mnc-<job>`. When a task 
 | a new system or big feature | `mnc-architect` (HLD), `mnc-ddd` when there are real business rules |
 | changing shared code, an API or a data model | `mnc-lld`, `mnc-principles`, `mnc-api-contract`, `mnc-code-graph`, `mnc-data-model` |
 | a change to a public API, command, config option or setup step | `mnc-tech-writer` |
-| UI work | `mnc-frontend-ui`, then `mnc-ux-review`; every browser check and UI test uses ego lite (`ego-browser`) |
+| design tokens, a new brand, or the user corrects how something looks | `mnc-design-system` (the correction becomes a rule of this project, and only this one) |
+| UI work | `mnc-frontend-ui` (a new feature starts with a moodboard), then `mnc-ux-review`; every browser check and UI test uses ego lite (`ego-browser`) |
+| a dashboard or chart; icons; movement; a 404, empty or error screen | `mnc-dashboard`; `mnc-icons`; `mnc-motion`; `mnc-graphics` |
+| the user asks for a UX plan or a user journey | `mnc-ux-plan` (only then) |
 | API or database work | `mnc-backend-api`, `mnc-backend-data`, `mnc-integrations` |
 | tests of any kind | `mnc-test-suite` (it routes to `mnc-tdd`, `mnc-e2e`, `mnc-regression`) |
 | load, scale, resilience | `mnc-local-sim`, `mnc-load`, `mnc-chaos` |

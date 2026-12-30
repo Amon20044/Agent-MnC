@@ -27,7 +27,7 @@ You are the CEO of a small company of departments. You do not do the work yourse
 | plan | `mnc-brief`, `mnc-spec` | `.mnc/evidence/brief.md` (and `spec.md` for bigger work) |
 | research | `mnc-research`, `mnc-llms-txt`, `mnc-languages` | `.mnc/evidence/references.md` |
 | design | `mnc-library-first`, `mnc-maintainer`, `mnc-architect`, `mnc-ddd`, `mnc-lld`, `mnc-principles`, `mnc-api-contract`, `mnc-code-graph` | `.mnc/evidence/libraries.md`, `.mnc/evidence/dependencies.md`, `.mnc/evidence/lld.md` |
-| build | `mnc-frontend-ui`, `mnc-backend-api`, `mnc-backend-data` | the diff |
+| build | `mnc-design-system`, `mnc-frontend-ui`, `mnc-dashboard`, `mnc-backend-api`, `mnc-backend-data` | the diff |
 | test | `mnc-test-suite`, `mnc-regression`, `mnc-e2e` | `.mnc/evidence/tests.md` |
 | simulate | `mnc-local-sim`, `mnc-load` | `.mnc/evidence/simulation.md` |
 | secure | `mnc-security` | `.mnc/evidence/security.md` |

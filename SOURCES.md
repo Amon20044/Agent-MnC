@@ -25,6 +25,10 @@ What Agent MNC is built on, with links to the official pages. Things we ran and 
 - npm registry search (`/-/v1/search`, which returns monthly downloads and dependents), crates.io API and the Go module proxy (`/<module>/@latest`): CHECKED by `libs.py`. pypistats.org for PyPI downloads: not reachable from our build machine, so the script reports "unknown" when it can't reach it. Untested against the live service.
 - Diataxis documentation framework: https://diataxis.fr . Keep a Changelog: https://keepachangelog.com/en/1.1.0/ . Semantic Versioning: https://semver.org
 - Human OS by Amon20044 (MIT): https://github.com/Amon20044/human-os . `mnc-human-os` installs it pinned to commit d3cf1186243b6d89d5089173ded2f11b8ba072d1, only with the user's yes. CHECKED: the `mnc-vet` scan of `skills/human-os` at that commit found 0 high and 1 medium finding (no license file inside the skill folder; the repo root is MIT). The `mnc vendor add` command in the skill was run into a throwaway home folder: it installed, pinned and linked the skill.
+- Frontend libraries and design sites: versions, licences and download counts read from the npm registry and GitHub, and every link opened (CHECKED 29 Dec 2026). The list is in [libraries-and-sites.md](skills/mnc-frontend-ui/references/libraries-and-sites.md).
+- Outside design skills named in [design-sequence.md](skills/mnc-frontend-ui/references/design-sequence.md): README, licence file and file list read on GitHub (CHECKED 29 Dec 2026). They were not security-vetted, and nothing from them is copied or bundled.
+- OWASP cheat sheets on authentication, sessions and authorization: https://cheatsheetseries.owasp.org
+- Motion: https://motion.dev/llms.txt . Bundle sizes, the `reducedMotion` default and which parts are paid come from its docs (CHECKED 29 Dec 2026). The three `mnc-motion` templates were type-checked and tested with `motion` 15 and `input-otp` 1.5.
 - The rest of the tool table, with links, is in [tools/guide.md](tools/guide.md).
 
 ## Standards
@@ -34,6 +38,8 @@ What Agent MNC is built on, with links to the official pages. Things we ran and 
 - Core Web Vitals thresholds: https://web.dev/articles/vitals
 - OWASP Top 10 and ASVS: https://owasp.org/www-project-top-ten/ and https://owasp.org/www-project-application-security-verification-standard/
 - WAI-ARIA Authoring Practices: https://www.w3.org/WAI/ARIA/apg/
+- Dyslexia fonts: Azzarello et al., meta-analysis of 15 studies, 2026: https://strathprints.strath.ac.uk/97732/ (CHECKED: the abstract). The remark on letter and word spacing in `mnc-frontend-a11y` comes from summaries of single studies, not from their full text.
+- Laws of UX: https://lawsofux.com
 
 ## Reused work, with credit
 
@@ -45,4 +51,5 @@ What Agent MNC is built on, with links to the official pages. Things we ran and 
 - The 13 departments, the four modes and which phases each mode runs.
 - The install loop: search, vet, the user's yes, install pinned to a commit, log every use.
 - The code-graph rule: fan-in of 5 or more, a cycle or a public API means an adapter instead of an in-place edit.
+- The starting points in `mnc-design-system`, the state graphics in `mnc-graphics` and the icon movement in `mnc-icons`.
 - Running the maintainer check before any code is written.

@@ -1,0 +1,27 @@
+/* MNC display settings. display-settings.js puts the choices on <html>; these tokens do the rest.
+   Use the tokens in your own styles: font-size: var(--text-body); min-height: var(--row). */
+:root {
+  --scale: 1;      /* text size */
+  --leading: 1.5;
+  --text-note: max(0.75rem, 0.75rem * var(--scale));   /* never under 12px */
+  --text-body: calc(0.875rem * var(--scale));
+  --text-title: calc(1.125rem * var(--scale));
+  --text-figure: calc(2rem * var(--scale));
+  --row: calc(2.75rem * max(1, var(--scale)));          /* rows grow with the text, never shrink */
+}
+[data-text="small"] { --scale: 0.9375; }
+[data-text="large"] { --scale: 1.125; }
+[data-text="largest"] { --scale: 1.25; }
+
+/* Letters, words and lines get more space together. Letter space alone can slow people down. */
+[data-reading="easy"] { --leading: 1.75; font-family: Verdana, "DejaVu Sans", Tahoma, sans-serif; letter-spacing: 0.03em; word-spacing: 0.14em; }
+[data-reading="easy"] :is(em, i) { font-style: normal; font-weight: 600; }
+
+/* Point your own grey and line tokens at stronger values here. */
+[data-contrast="more"] { --text-quiet: CanvasText; --line: GrayText; }
+
+[data-motion="less"] :is(*, ::before, ::after) { animation-duration: 0.01ms !important; animation-delay: 0ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+/* Works before any script has run. */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; animation-delay: 0ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
